@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Результат регистрации</title>
+</head>
+<body>
+    <h1>Данные регистрации</h1>
+    <ul>
+        <li><strong>Имя пользователя:</strong> {{ data.username }}</li>
+        <li><strong>Email:</strong> {{ data.email }}</li>
+        <li><strong>Пароль:</strong> (скрыт)</li>
+        <li><strong>Согласие с правилами:</strong> {{ data.agree_rules }}</li>
+    </ul>
+    <a href="{% url 'register' %}">Вернуться к регистрации</a>
+</body>
+</html>
